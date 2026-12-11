@@ -6,7 +6,7 @@
 const REPO_OWNER = "nrg-file-upload";
 const REPO_NAME = "Online-Lua";
 const BRANCH = "main";
-const LUA_FILENAME = "1.lua";
+const LUA_FILENAME = "VXR.lua";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
